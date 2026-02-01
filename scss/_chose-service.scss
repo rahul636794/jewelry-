@@ -1,0 +1,19 @@
+.chose-searvice{
+    .box-item{
+      .box-item-image{
+        img{
+          width: 90px;
+        }
+      }
+      .box-item-title{
+        h3{
+          margin-top: $font-small !important;
+          font-size: $font-medium;
+        }
+        p{
+          font-size: 15px;
+          padding: 0% 10px;
+        }
+      }
+    }
+  }

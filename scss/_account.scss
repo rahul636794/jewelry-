@@ -1,0 +1,66 @@
+.account-form{
+    background-color: #fff1fd;
+    .account-title{
+      h4{
+        margin-bottom: $margin-large !important;
+      }
+      p{
+        font-size: $font-regelur;
+      }
+    }
+    .account-form-email{
+      margin-top: $margin-bold !important;
+      label{
+        font-size: 18px;
+      }
+      span{
+        color: red;
+        font-size: 18px;
+      }
+      input{
+        padding: $padding;
+        border-radius: 0%;
+        &:focus{
+          border: solid 1px rgb(94, 93, 93);
+          box-shadow: none;
+        }
+      }
+    }
+    .account-form-password{
+      margin-top: $margin-bold !important;
+      label{
+        font-size: 18px;
+      }
+      span{
+        color: red;
+        font-size: 18px;
+      }
+      input{
+        padding: $padding;
+        border-radius: 0%;
+        &:focus{
+          border: solid 1px rgb(94, 93, 93);
+          box-shadow: none;
+        }
+      }
+    }
+    .login-account{
+      a{
+        padding: 8px $padding-medium;
+        background-color: $headding-color;
+        text-decoration: none;
+        color: $text-color;
+        font-size: $font-regelur;
+        &:hover{
+          @include hover;
+        }
+      }
+    }
+    .last-password{
+      a{
+        text-decoration: none;
+        color: $headding-color;
+        font-size: 18px;
+      }
+    }
+  }

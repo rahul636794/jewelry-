@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jewelry-website</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/fontawesome.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+   <!--- nav bar --->
+   <nav class="navbar-expand-lg home-navbar-section">
+    <div class="container">
+      <div class="row ">
+        <div class="col-6 align-items-center d-flex">
+          <span>PHONE SHOPING</span>
+            <a href="tel:+">+(23) 000 123 UJ</a>
+        </div>
+        <div class="col-6 ">
+            <div class="collapse align-items-center gap-3 d-flex" id="navbarNav">
+                <ul class="navbar-nav gap-3">
+                  <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="account.html">My Account</a>
+                  </li>
+                  <li class="nav-item log-in">
+                    <a class="nav-link" href="#">Login</a>
+                    
+                    <div class="login-card">
+                      <h3 class="mb-4 mt-5">User Login</h3>
+                        <div class="login d-flex gap-4 mb-5">
+                          <i class="fa-regular fa-user"></i>
+                          <input type="username" placeholder="Username">
+                        </div>
+                        <div class="login d-flex gap-4 mb-5">
+                          <i class="fa-solid fa-lock"></i>
+                          <input type="password" placeholder="Password">
+                        </div>
+                        <div class="login-button d-flex gap-4 mb-4">
+                          <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                          <a href="">Login</a>
+                        </div>
+                        <a class="mb-5" href="">forgot password</a>
+                    </div>
+                  </li>
+                  <li class="nav-item">
+                    <!-- Button trigger modal -->
+              <a class="nav-link" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">Create an account</a>
+                  </li>
+                </ul>
+                <div class="socal-icon-online-aap d-flex gap-3">
+                  <a href="#"> <i class="fa-brands fa-facebook-f"></i></a>
+                  <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                  <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                  <a href="#"> <i class="fa-brands fa-instagram"></i></a>
+                </div>
+
+              <div class="dropdown">
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Currency
+                  </a>
+                  <ul class="dropdown-menu dropdown-menu-dark">
+                    <li><a class="dropdown-item" href="#">USA</a></li>
+                    <li><a class="dropdown-item" href="#">IND</a></li>
+                    <li><a class="dropdown-item" href="#">RUS</a></li>
+                    <li><a class="dropdown-item" href="#">CHIN</a></li>
+                    
+                  </ul>
+                </li>
+              </div>
+              </div>
+
+        </div>
+      
+      </div>
+      
+    </div>  
+    <!-- Modal -->
+<div class="modal" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <h2 class="modal-title fs-5 mb-4 text-center" id="exampleModalLabel">REGISTER ACCOUNT</h2>
+        <div class="mb-4">
+          <label for="name" class="form-label">Last Name</label>
+          <input type="name" class="form-control" id="name">
+        </div>
+        <div class="mb-4">
+          <label for="email" class="form-label">Email</label> 
+          <input type="email" class="form-control" id="email">
+        </div>
+        <div class="mb-4">
+          <label for="password" class="form-label">Your Password</label>
+          <input type="password" class="form-control" id="password">
+        </div>
+
+        <a class="mt-3" href="">CREATE ACCOUNT</a>
+      </div>
+    </div>
+  </div>
+</div>
+    <hr class="hr">
+
+    <div class="container">
+      <div class="row">
+      <div class="col-4">
+        <a href="index.html"><img src="images/company-logo.png" alt=""></a>
+      </div>
+      <button class="navbar-toggler toggle-button-but" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"><i class="fa-solid fa-bars"></i></span>
+      </button>
+    <div class="col-8">
+      <div class="offcanvas offcanvas-end menu-home-section  align-items-center" id="offcanvasNavbar">
+        <div class="d-flex toggle-botton-nav-small nav-logo">
+          <a href="index.html"><img src="images/nav-logo.png" alt=""></a>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <ul class="navbar-nav nav-bar-toggle-nav justify-content-end">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Pages
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="about.html">About-us</a></li>
+              <li><a class="dropdown-item" href="contact.html">Contact</a></li>
+              <li><a class="dropdown-item" href="cart.html">Cart</a></li>
+              <li><a class="dropdown-item" href="wishlist.html">Wishlist</a></li>
+              
+              <li><a class="dropdown-item" href="faq.html">FAQ</a></li>
+            </ul>
+          </li>
+          <li class="nav-item d-flex align-items-center">
+            <a class="nav-link" href="gallery.html">Gallery</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Collections
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="collections.html">Dolorem Sed</a></li>
+              <li><a class="dropdown-item" href="collections.html">Proident Nulla</a></li>
+              <li><a class="dropdown-item" href="collections.html">Phasellus Leo</a></li>
+              <li><a class="dropdown-item" href="collections.html">Tristique Amet</a></li>
+              <li><a class="dropdown-item" href="collections.html">Modern Style</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+        </ul>
+
+        <div class="search-icon">
+          <a href=""><i class="fa-solid fa-magnifying-glass"></i></a>
+
+          <div class="search-butt-icon dropdown">
+            <a class="dropdown-toggle" data-bs-toggle="dropdown" role="button" aria-expanded="false" href=""><i class="fa-solid fa-magnifying-glass"></i></a>
+            <ul class="dropdown-menu">
+              <input type="text" placeholder="search">
+            </ul>
+          </div>
+          <div class="search-icon-input">
+            <label><a href=""><i class="fa-solid fa-magnifying-glass"></i></a></label>
+            <input type="text" class="form-control" placeholder="search">
+          </div>
+        </div>
+        <div class="wishlist-icon">
+          <a href="wishlist.html"><i class="fa-regular fa-heart"></i></a>
+          <span>0</span>
+        </div>
+        <div class="cart-icon">
+            <a href="cart.html">Cart</a>
+            <span>0</span>
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  </nav>
+<!--- End nav-bar --->
+
+<div class="home-section-1 pt-3 pb-3">
+    <div class="container">
+      <div class="row">
+       <div class="col-12">
+          <nav aria-label="breadcrumb breac-home d-flex align-items-center">
+            <ol class="breadcrumb m-0 d-flex align-items-center">
+              <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+              <li class="breadcrumb-item active d-flex align-items-center" aria-current="page">Dolorem Sed</li>
+            </ol>
+          </nav>
+       </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="collection-detail-page pt-4 pb-5">
+    <div class="container">
+      <div class="row row-gap-3">
+        <div class="col-12 text-center main-headding">
+          <h3>Curabitur cursus dignis</h3>
+        </div>
+      </div>
+      <div class="row justify-content-center mt-3 mb-5 row-gap-3">
+        <div class="col-8">
+          <div class="detail-page">
+            <div class="banner-slider d-flex">
+              <div class="slider slider-nav thumb-image">
+                <div class="thumbnail-image mb-2">
+                  <div class="thumbImg">
+                     <a href="javascript: void(0);"> <img src="images/detail-images.png"></a>
+                  </div>
+              </div>
+                <div class="thumbnail-image mb-2">
+                  <div class="thumbImg">
+                     <a href="javascript: void(0);"> <img src="images/detail-images-1.png"></a>
+                  </div>
+              </div>
+              <div class="thumbnail-image mb-2">
+                <div class="thumbImg">
+                   <a href="javascript: void(0);"> <img src="images/detail-images-2.png"></a>
+                </div>
+            </div>
+            <div class="thumbnail-image mb-2">
+              <div class="thumbImg">
+                 <a href="javascript: void(0);"><img src="images/detail-images-3.png" alt=""></a>
+              </div>
+          </div>
+          <div class="thumbnail-image mb-2">
+            <div class="thumbImg">
+               <a href="javascript: void(0);"> <img src="images/detail-images-4.png"></a>
+            </div>
+        </div>
+              
+                
+            </div>
+                <div class="slider slider-for">
+                    <div class="slider-banner-image">
+                        <img src="images/detail-images.png">
+                    </div> 
+                    <div class="slider-banner-image">
+                        <img src="images/detail-images-1.png">
+                    </div> 
+                    <div class="slider-banner-image">
+                        <img src="images/detail-images-2.png">
+                    </div> 
+                     <div class="slider-banner-image">
+                        <img src="images/detail-images-3.png">
+                    </div> 
+                    <div class="slider-banner-image">
+                        <img src="images/detail-images-4.png">
+                    </div> 
+                </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="row row-gap-3">
+      <div class="col-md-6 collection-main-title">
+       <div class="collection-title">
+        <div class="collection-pera mb-4">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem minus in saepe provident consequuntur molestiae, tempora iste tenetur aperiam dolorum quia <br> ducimus libero voluptatibus Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam, consectetur.   repellendus vitae reprehenderit ullam sunt labore beatae. Voluptas dolorum excepturi mollitia quo corporis commodi nulla minima.</p>
+        </div>
+        <div class="collection-tag">
+          <h3>Tags:</h3>
+          <ul class="d-flex flex-wrap gap-2">
+            <li><a href="javascript: void(0);">100-200,</a></li>
+            <li><a href="javascript: void(0);">Best-sale,</a></li>
+            <li><a href="javascript: void(0);">Sale off,</a></li>
+            <li><a href="javascript: void(0);">Black,</a></li>
+            <li><a href="javascript: void(0);">Gen,</a></li>
+            <li><a href="javascript: void(0);">Big sale,</a></li>
+            <li><a href="javascript: void(0);">white,</a></li>
+            <li><a href="javascript: void(0);">S,</a></li>
+            <li><a href="javascript: void(0);">L,</a></li>
+            <li><a href="javascript: void(0);">Red,</a></li>
+            <li><a href="javascript: void(0);">M,</a></li>
+            <li><a href="javascript: void(0);">Above-200</a></li>
+          </ul>
+        </div>
+       </div>
+      </div>
+      <div class="col-md-6 collection-mail-title ">
+        <div class="collecction-section-color-title">
+          <div class="colour-title d-flex align-items-center">
+            <h3>Colour</h3>
+            <div class="gap-2 d-flex colour">
+              <a class="black"  href="javascript: void(0);"></a>
+              <a class="green"  href="javascript: void(0);"></a>
+              <a class="blue"  href="javascript: void(0);"></a>
+              <a class="red"  href="javascript: void(0);"></a>
+              <a href="javascript: void(0);"></a>
+            </div>
+          </div>
+          <div class="colour-title d-flex align-items-center flex-wrap row-gap-3 mt-4 mb-5">
+            <h3>Size</h3>
+            <div class="gap-3 d-flex pagination">
+              <a class="page-link" href="javascript: void(0);">SMALL</a>
+              <a class="page-link" href="javascript: void(0);">MEDIUM</a>
+              <a class="page-link" href="javascript: void(0);">LARGE</a>
+            </div>
+          </div>
+          <hr class="hr-1">
+        </div>
+
+        <div class="quantity mt-3">
+          <section>
+            <form action="">
+              <p class="qty mb-1">
+                <label style="font-size: 18px;" for="qty">Quantity:</label>
+               <div>
+                <button class="qtyminus border-0" data-bs-custom-class="custom-tooltip" data-bs-title="minus"  data-bs-toggle="tooltip" data-bs-placement="top" style="background-color: rgb(227 226 226); padding: 7px 10px;" aria-hidden="true">&minus;</button>
+                <input class="text-center" style="width: 100px; padding: 5px 0px; border: none; outline: none;" name="qty" id="qty" min="1" max="10" step="1" value="1">
+                <button class="qtyplus border-0" data-bs-custom-class="custom-tooltip" data-bs-title="pluse"  data-bs-toggle="tooltip" data-bs-placement="top" style="background-color: rgb(227 226 226); padding: 7px 10px;" aria-hidden="true">&plus;</button>
+               </div>
+              </p>
+            </form>			
+          </section>
+        </div>
+
+        <div class="price-sale d-flex">
+          <h3>NaN</h3>
+          <span data-currency-null="nan">nan</span>
+        </div>
+        <div class="button-collection">
+          <a class="collection-button" href="#">ADD TO CART</a>
+        </div>
+        <div class="email-address d-flex gap-2 align-items-center">
+          <i class="fa-solid fa-envelope"></i>
+          <a  class="add-email" href="mailto:www.jewelryemail.com">SEND EMAIL</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="newsletter-section pt-5 pb-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-12">
+        <div class="newsletter-contant">
+          <h3>Sign up for our newsletter</h3>
+          <strong>NEW BLACK FRIDAY FLASH SALES <br>
+            Up to 50% off*</strong>
+            <div class="gmail-search-button d-flex gap-3">
+              <div class="form-floating ">
+                <input type="email" id="floatingInput" placeholder="Email Address....">
+              </div>
+              <span><a class="icon-link icon-link-hover" href="#">
+                Join
+               <i class="fa-solid fa-arrow-right bi"></i>
+              </a></span>
+            </div>
+            <p>
+              By signing up you agree with our Terms & Conditions and Privacy Policy
+              . To opt out, click Unsubscribe in our emails.
+            </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="jewelry-footer-section pt-5 pb-2">
+  <div class="container">
+    <div class="row justify-content-between row-gap-3">
+      <div class="col-sm-6 col-md-2">
+        <div class="company-logo-jewelry">
+         <a href="index.html"> <img src="images/company-logo.png" alt=""></a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-2">
+       <div class="menu-footer">
+          <h3>Company</h3>
+          <ul>
+            <li><a href="">Our Story</a></li>
+            <li><a href="">Our Stores</a></li>
+            <li><a href="">Our Materials</a></li>
+            <li><a href="">Sustainability</a></li>
+            <li><a href="">Careers</a></li>
+            <li><a href="">Sitemap</a></li>
+          </ul>
+       </div>
+      </div>
+      <div class="col-sm-6 col-md-2">
+        <div class="menu-footer">
+          <h3>Help</h3>
+          <ul>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="collections.html">Size Guide</a></li>
+            <li><a href="">Delivery & Returns</a></li>
+            <li><a href="collection-section.html">collection</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+       </div>
+      </div>
+      <div class="col-sm-6 col-md-2">
+        <div class="menu-footer">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="collection-section.html">Bestsellers</a></li>
+            <li><a href="collection-section.html">Combos</a></li>
+            <li><a href="collection-section.html">Socks</a></li>
+            <li><a href="collection-section.html">Face Masks</a></li>
+            <li><a href="collection-section.html">Gifting Guide</a></li>
+          </ul>
+       </div>
+      </div>
+      <div class="col-sm-6 col-md-3">
+        <div class="footer-socal-app">
+          <h3>Get in Touch</h3>
+          <ul class="d-flex gap-3">
+            <li><a href=""><i class="fa-brands fa-facebook-f"></i></a></li>
+            <li><a href=""><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href=""><i class="fa-brands fa-linkedin"></i></a></li>
+            <li><a href=""><i class="fa-brands fa-twitter"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="copyright">
+    <hr>
+    <p>Copyright © 2023 Auriane. All Rights Reserved</p>
+  </div>
+</div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+  <!-- slider -->
+  <script>
+  
+    $('.slider-for').slick({
+        slidesToShow: 1,
+        slidesToScroll: 1,
+        arrows: false,
+        fade: true,
+        asNavFor: '.slider-nav'
+    });
+    $('.slider-nav').slick({
+        slidesToShow: 4,
+        slidesToScroll: 1,
+        vertical:true,
+        asNavFor: '.slider-for',
+        dots: false,
+        focusOnSelect: true,
+        verticalSwiping:true,
+        responsive: [
+        {
+            breakpoint: 992,
+            settings: {
+              vertical: false,
+            }
+        },
+        {
+          breakpoint: 768,
+          settings: {
+            vertical: false,
+          }
+        },
+        {
+          breakpoint: 580,
+          settings: {
+            vertical: false,
+            slidesToShow: 3,
+          }
+        },
+        {
+          breakpoint: 380,
+          settings: {
+            vertical: false,
+            slidesToShow: 2,
+          }
+        }
+        ]
+    });
+     </script>
+
+      <!-- quantity -->
+      <script>
+        var input = document.querySelector('#qty');
+var btnminus = document.querySelector('.qtyminus');
+var btnplus = document.querySelector('.qtyplus');
+
+if (input !== undefined && btnminus !== undefined && btnplus !== undefined && input !== null && btnminus !== null && btnplus !== null) {
+	
+	var min = Number(input.getAttribute('min'));
+	var max = Number(input.getAttribute('max'));
+	var step = Number(input.getAttribute('step'));
+
+	function qtyminus(e) {
+		var current = Number(input.value);
+		var newval = (current - step);
+		if(newval < min) {
+			newval = min;
+		} else if(newval > max) {
+			newval = max;
+		} 
+		input.value = Number(newval);
+		e.preventDefault();
+	}
+
+	function qtyplus(e) {
+		var current = Number(input.value);
+		var newval = (current + step);
+		if(newval > max) newval = max;
+		input.value = Number(newval);
+		e.preventDefault();
+	}
+		
+	btnminus.addEventListener('click', qtyminus);
+	btnplus.addEventListener('click', qtyplus);
+  
+}
+       </script>
+
+
+<!-- tooltip -->
+
+<script>
+  const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+</script>
+</body>
+</html>

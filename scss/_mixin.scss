@@ -1,0 +1,50 @@
+@mixin flex($par1){
+    display: flex;
+    justify-content: $par1;
+}
+@mixin anker-comecode{
+    text-decoration: none;
+    color: black;
+    display: inline-block;
+}
+
+@mixin before-comencode{
+    content: "";
+    position: absolute;
+    top: -15px;
+    right: -18px;
+    background-color: #FFBA08;
+    width: 23px;
+    height: 23px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 26px;
+    color: #000;
+    font-size: 14px;
+}
+
+@mixin heigth-width{
+    width: 100%;
+    height: 100%;
+}
+@mixin hw-none{
+    width: 0px;
+    height: 0px;
+}
+
+@mixin carousel-button{
+    position: absolute;
+      top:50%;
+      right: 0%;
+      padding: 0px 30px;
+      align-items: center;
+      color: #fff;
+      text-decoration: none;
+      font-size: $font-bold;
+      display: inline-block;
+}
+@mixin hover{
+    transition: .3s linear;
+    color: $text-color;
+    background-color: $hover;
+}

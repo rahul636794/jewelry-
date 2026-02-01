@@ -1,0 +1,230 @@
+
+
+
+
+
+
+.cart-section{
+    .main-headding{
+      h3{
+        font-size: $font-regelur;
+      }
+    }
+  
+    .cart-main-headding{
+      background-color: rgb(235 235 235);
+      border-radius: 2px;
+      padding: 16px 0px;
+      padding-top: 20px;
+      display: none;
+      @media (min-width: 992px){
+        display: flex;
+      }
+      .item-cart-title{
+        h5{
+          text-align: center;
+          margin: 0%;
+          font-size: 15px !important;
+        }
+      }
+    }
+  
+    .project-item{
+      border: solid 1px #e3e3e3;
+      .cart-itel-box-1{
+        .headding{
+          margin: 20px 0px;
+          @media (min-width: 1200px){
+            display: none;
+          }
+         h4{
+          font-size: 16px;
+          
+         }
+        }
+        .cart-itembox{
+          .cart-itembox-image{
+            @media (min-width: 1200px){
+              margin: 20px 0px;
+            }
+            img{
+              width: 170px;
+              background-color: #f7f7f7;
+            }
+          }
+          .cart-itembox-title{
+           a{
+            text-decoration: none;
+            color: $headding-color;
+            &:hover{
+              color: $button-color;
+            }
+            p{
+              margin: 0%;
+            }
+           }
+          }
+        }
+      }
+      .cart-itel-box-2{
+        .headding{
+          margin: 20px 0px;
+          @media (min-width: 1200px){
+            display: none;
+          }
+          h4{
+            font-size: 16px;
+          }
+        }
+        .price-product{
+          margin-top: 20px;
+          @media (min-width: 1200px){
+            margin: 50px 0px;
+          }
+          span{
+            font-size: $font-large;
+            display: inline-block;
+            font-weight: 300;
+          }
+        }
+      }
+    
+      .cart-itel-box-3{
+        .headding{
+          margin: 20px 0px;
+          @media (min-width: 1200px){
+            display: none;
+          }
+          h4{
+            font-size: 16px;
+          }
+        }
+        .cart-quty{
+          margin-top: 25px;
+          @media (min-width: 992px){
+            margin-top: 50px;
+          }
+          @media (min-width: 1200px){
+            margin-top: 56px;
+          }
+          input{
+            width: 60px;
+            border-radius: 0%;
+            border: solid 1px #cbc0c0;
+            text-align: center;
+            &:focus-visible{
+              outline: none;
+            }
+          }
+        }
+      }
+      .cart-itel-box-4{
+        .headding{
+          margin: 20px 0px;
+          @media (min-width: 1200px){
+            display: none;
+          }
+          h4{
+            font-size: 16px;
+          }
+        }
+        .subtotel{
+          margin-top: 50px;
+          margin-top: 0px;
+          @media (min-width: 992px){
+            margin-top: 50px;
+          }
+          span{
+            font-size: $font-large;
+            display: inline-block;
+            font-weight: 300;
+          }
+        }
+      }
+     
+      .cart-itel-box-5{
+        .remover-button{
+          margin-top: 56px;
+          margin-top: 10px;
+          padding-bottom: 20px;
+          @media (min-width: 992px){
+            margin-top: 58px;
+          }
+          a{
+            text-decoration: none;
+            color: #302d2d;
+            &:hover{
+              color: red;
+              transition: all .3s linear;
+            }
+          }
+        }
+      }
+    
+     
+    }
+   .ubdate-button{
+    border-top: none;
+
+    .project-ubdate-1{
+      display: none;
+      @media (min-width: 992px){
+        display: block;
+      }
+    }
+    .project-ubdate-2{
+      display: none;
+      @media (min-width: 992px){
+        display: block;
+      }
+    }
+    .ubdate-qut{
+      margin: 20px 0px;
+      a{
+        padding: 6px 20px;
+        padding-bottom: 5px;
+        color: $text-color;
+        border: solid 1px $para-color;
+        background-color: $para-color;
+        text-decoration: none;
+        display: inline-block;
+        border-radius: 6px;
+        &:hover{
+          background-color: $text-color;
+          border: solid 1px $para-color;
+          color: $headding-color;
+          transition: all .3s linear;
+        }
+      }
+    }
+    .totle-prodect-price{
+      span{
+        display: inline-block;
+        margin: 10px 0px;
+        font-size: $font-large;
+        @media (min-width: 768px){
+          margin: 20px 0px;
+        }
+  
+      }
+    }
+   }
+   .proced-chackout{
+    margin: 20px 0px;
+    display: flex;
+    justify-content: end;
+    a{
+      text-decoration: none;
+      display: inline-block;
+      padding: 6px 20px;
+      border: solid 1px $para-color;
+      border-radius: 4px;
+      color: $headding-color;
+      &:hover{
+        background-color: $para-color;
+        color: $text-color;
+        transition: all .3s linear;
+      }
+    }
+   }
+  }

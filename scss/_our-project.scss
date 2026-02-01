@@ -1,0 +1,87 @@
+.row{
+  .col-12{
+    .main-headding-title{
+      margin-top: 40px;
+      h3{
+        margin: 0px;
+        font-size: 28px;
+        font-weight: 500;
+      }
+      p{
+        color: #FFBA08;
+        margin-top: 2px;
+      }
+    }
+  }
+}
+
+.our-project-carousel-section{
+    background-color: #FFF5F5;
+  
+    .project-image{
+      margin-top: 20px;
+      background-color: $text-color;
+      .project-img-image{
+        height: 320px;
+        position: relative;
+  
+        &:hover .card-img-top-1{
+          display: block;
+          transition: all .7s ease-in-out;
+          opacity: 1;
+        }
+        &:hover img .card-img-top{
+          display: none;
+        }
+        .card-img-top{
+          height: 100%;
+          width: 100%;
+        }
+        .card-img-top-1{
+          width: 100% !important;
+          height: 100%;
+          left: 0px;
+          opacity: 0;
+          position: absolute;
+          top: 0px;
+          transition: all .4s ease-out;
+        }
+      }
+      hr{
+        border: solid 1px #000;
+      }
+      
+      .card-body{
+        padding: 5px $padding-small;
+        padding-bottom: 8px;
+  
+        .project-name{
+          p{
+            margin: 0%;
+            margin-bottom: 6px;
+            font-size: $font-small;
+            font-weight: 500;
+          }
+          span{
+            a{
+              color: $icon-color;
+            }
+          }
+        }
+        .project-price{
+          b{
+            margin-bottom: 6px;
+            display: inline-block;
+          }
+          p{
+            margin: 0%;
+            text-decoration: line-through;
+            color: #838383;
+          }
+        }
+      }
+    }
+    .owl-dots{
+      margin-top: $margin-medium !important;
+    }
+  }

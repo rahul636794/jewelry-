@@ -1,0 +1,127 @@
+.discover-collections-section{
+    background-color: #FFF5F5;
+    .video-play{
+      position: relative;
+      display: flex;
+      height: 100%;
+  
+      .video-wrapper {
+        position: relative;
+        width: 100%;
+        height: 280px;
+        @media (min-width: 576px){
+          width: 510px;
+          height: 281px;
+        }
+        @media (min-width: 768px){
+          width: 689px;
+          height: 300px;
+        }
+        @media (min-width: 992px){
+          width: 448px;
+          height: 300px;
+        }
+        @media (min-width: 1200px) {
+          width: 555px;
+          height: 292px;
+        }
+        iframe{
+          width: 100%;
+          height: 280px;
+          @media (min-width: 576px){
+            width: 510px;
+            height: 281px;
+          }
+          @media (min-width: 768px){
+            width: 689px;
+            height: 299px;
+          }
+          @media (min-width: 992px){
+            width: 448px;
+            height: 300px;
+          }
+          @media (min-width: 1200px) {
+            width: 555px;
+            height: 292px;
+          }
+        }
+        #video-poster {
+          background:#000;
+          position: absolute;
+          width: 100%;
+          height: 100%;
+          z-index: 99;
+          top: 0;
+          cursor: pointer;
+  
+          img {
+            transition:all .3s ease;
+            -moz-transition:all .3s ease;
+            -webkit-transition:all .3s ease;
+
+            max-width: 100%;
+            height: 281px;
+            @media (min-width: 768px){
+              width: 690px;
+              height: 301px;
+            }
+            @media (min-width: 1200px) {
+              width: auto;
+              height: 293px;
+            }
+            &:hover{
+              opacity: 0.8;
+            }
+          }
+          .play-icon {
+            display: block;
+            text-align: center;
+            line-height: 70px;
+            width:60px;
+            height:60px;
+            border-radius: 100%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform:translate(-50%, -50%);
+            -moz-transform:translate(-50%, -50%);
+            -webkit-transform:translate(-50%, -50%);
+  
+            svg{
+              fill:#fff;
+            }
+          }
+        }
+      }
+    }
+    .collections-title{
+      h3{
+        font-size: $font-bold;
+        font-weight: 400;
+        margin-top: 5px;
+      }
+      .img-image{
+        img{
+          width: 195px;
+          @media (min-width: 992px){
+            width: 166px;
+          }
+          @media (min-width: 1200px){
+            width: 190px;
+          }
+        }
+      }
+      a{
+        padding: 8px $padding-large;
+        background-color: #000;
+        color: $text-color;
+        display: inline-block;
+        margin-top: $margin-regelur;
+        padding-bottom: 7px;
+        text-decoration:none;
+        &:hover{
+          @include hover;
+        }
+      }
+    }
+  }

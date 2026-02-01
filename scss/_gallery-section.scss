@@ -1,0 +1,56 @@
+
+.gallery-section{
+	.gallery-image{
+		.img-box{
+			overflow: hidden;
+			display: inline-block;
+			color: white;
+			position: relative;
+			text-align: center;
+			background-color: #fff;
+			a{
+				text-decoration: none;
+				display: inline-block;
+				img {
+					transform: scale(1.0);
+					transition: transform 0.4s ease;
+					width: 100%;
+				  }
+			}
+
+			&:hover .caption{
+				transform: translateY(-20px);
+				opacity: 1.0;
+			  }
+			&:hover .transparent-box {
+				background-color:rgba(0, 0, 0, 0.5);
+				opacity: 1;
+			  }
+			  &:hover img { 
+				transform: scale(1.1);
+			  }
+			.transparent-box {
+				background-color:rgba(0, 0, 0, 0);
+				position: absolute;
+				bottom: 30px;
+				left: 0;
+				opacity: 0.0;
+				transition: background-color 0.3s ease;
+
+				.caption {
+					position: absolute;
+					width: 100%;
+					height: 100%;
+					bottom: 5px;
+					left: 20px;
+					transition: transform 0.3s ease, opacity 0.3s ease;
+					a{
+						text-decoration: none;
+						display: inline-block;
+						color: $headding-color;
+					}
+				  }
+			  }
+		  }
+	}
+}

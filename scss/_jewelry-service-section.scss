@@ -1,0 +1,17 @@
+.jewelry-servics-section{
+    background-color: $bg-color;
+    .jewelry-card{
+      border: none;
+      background: none;
+      i{
+        color:$icon-color;
+        font-size: $font-medium;
+      }
+      .jewelry-title{
+        h5{
+          font-size: $font-regelur;
+          margin-top: 5px;
+        }
+      }
+    }
+  }

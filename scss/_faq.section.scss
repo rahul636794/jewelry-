@@ -1,0 +1,58 @@
+.faq-section{
+	.main-headding{
+		h3{
+			font-size: $font-regelur;
+		}
+	}
+	.accordion{
+		.accordion-item{
+			.accordion-header{
+				padding: 15px;
+				background-color: none;
+				display: flex;
+				a{
+					display: block !important;
+					text-decoration: none;
+					display: inline-block;
+					color: $headding-color;
+					i{
+						font-size: $font-regelur;
+					}
+
+				}
+				.minus-button{
+						display: none !important;
+				}
+				.accordion-button{
+					padding-left: 15px !important;
+					flex-direction: row-reverse;
+					padding: 0%;
+					justify-content: start;
+					background: none !important;
+					&:focus{
+						border: none;
+						box-shadow: none;
+					}
+					&::after{
+						display: none;
+						margin-left: 0px;
+						margin-right: 15px;
+						background: none;
+					}
+					
+				}
+			}
+			.accordion-header:not(.collapsed){
+				a{
+					&:first-child{
+						display: none !important;
+					}
+				}
+				.minus-button{
+					display: block !important;
+				}
+			}
+			
+		}
+	}
+}

@@ -1,0 +1,56 @@
+.newsletter-section{
+    background-color: #FFF5F5;
+    .newsletter-contant{
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      max-width: 580px;
+      margin: auto;
+  
+      h3{
+        font-size: $font-large;
+      }
+      strong{
+        text-align: center;
+        font-weight: 400;
+        margin-bottom: $margin;
+      }
+      .gmail-search-button{
+        .form-floating{
+          input{
+            width: 220px;
+            font-weight: 400;
+            padding: 8px 6px;
+            border:  solid 1px $text-color;
+            border-radius: 2px;
+            &:focus-visible{
+              outline: #9579E3;
+              border: solid 1px #9579E3;
+              transition: .8s;
+            }
+          }
+        }
+        span{
+          a{
+            padding: 9px 15px;
+            background-color: $headding-color;
+            color: $text-color;
+            text-decoration: none;
+            &:hover{
+              @include hover;
+            }
+            &:hover i{
+              transition: all .3s ease-in-out transform;
+            }
+          i{
+            padding-left: 5px;
+          }
+          }
+        }
+      }
+      p{
+        text-align: center;
+        margin-top: $margin-small;
+      }
+    }
+  }

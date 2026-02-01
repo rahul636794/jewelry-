@@ -1,0 +1,252 @@
+#animated-carousel .carousel-control {
+    width: 6%;
+    text-shadow: none;
+  }
+  
+  #animated-carousel h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 30px;
+    font-weight: bold;
+  }
+  
+  #animated-carousel .carousel-indicators li {
+    width: 14px;
+    height: 14px;
+    background-color: rgba(255, 255, 255, .4);
+    border: none;
+  }
+  
+  #animated-carousel .carousel-indicators .active {
+    width: 16px;
+    height: 16px;
+    background-color: #fff;
+    border: none;
+  }
+  
+  .carousel-fade .carousel-inner .item {
+    -webkit-transition-property: opacity;
+    transition-property: opacity;
+  }
+  
+  .carousel-fade .carousel-inner .item,
+  .carousel-fade .carousel-inner .active.left,
+  .carousel-fade .carousel-inner .active.right {
+    opacity: 1;
+    transition: all .4s;
+  }
+  
+  .carousel-fade .carousel-inner .active {
+    opacity: 1;
+  }
+
+  
+  
+ 
+ 
+ .item {
+    .col-12{
+
+     .carousel-image{
+      img{
+       height: 650px;
+       @media (min-width: 992px){
+        max-width: 100%;
+        height: 100%;
+       }
+      }
+        &::before{
+          content: "";
+          background-color: #521B57;
+          opacity: 40%;
+          width: 100%;
+          height: 100%;
+          position: absolute;
+        }
+      }
+      .carosel-captions{
+        position: absolute;
+        width: 100%;
+        height:100%;
+        z-index: 11;
+        @include flex(start);
+        flex-direction: column;
+      
+        padding: 0px 80px;
+        top: 37% !important;
+        @media (min-width: 576px) {
+          top: 40%;
+        }
+
+        .carousel-title{
+          span{
+            font-size: $font-regelur;
+            color: #fff;
+            margin-bottom: $margin;
+            display: inline-block;
+            animation-delay: 1s;
+            font-weight: 300;
+            font-family: 'Josefin Sans', sans-serif;
+            
+            @media (min-width: 768px){
+              font-size: $font-medium;
+              margin-bottom: $margin-regelur;
+            }
+          }
+          h4{
+            font-size: 40px;
+            color: $text-color;
+            font-family: 'Josefin Sans', sans-serif;
+            font-weight: 400;
+            @media (min-width: 768px){
+              font-size: 70px;
+            }
+
+          }
+          p{
+            font-size: $font-regelur;
+            color: $text-color;
+            margin-top: $margin-regelur;
+            margin-bottom:50px;
+            font-weight: 300;
+            font-family: 'Josefin Sans', sans-serif;
+            b{
+              font-size: $font-regelur;
+              color:$para-color;
+              font-weight: 400;
+            font-family: 'Josefin Sans', sans-serif;
+            }
+          }
+        }
+        
+        .carousel-button{
+          position: relative;
+
+          &:hover  a{
+            top: -0px;
+            left: 0px;
+            color: $text-color;
+            border: solid 2px $para-color;
+            transition: all .3s linear;
+          }
+          &:hover span{
+            background-color: #000;
+            transition: all .3s;
+          }
+         a{
+            content: "sa";
+            position: absolute;
+            width: 190px;
+            height: 50px;
+            top: -15px;
+            left: 12px;
+            padding-top: 10px;
+            font-size: 22px;
+            border: solid 2px #ffffff;
+            z-index: 1;
+         }
+         span{
+          width: 190px;
+          height: 50px;
+          border-radius: 4px;
+          background-color:$button-color;
+          position: absolute;
+          z-index: 0;
+         }
+        }
+      }
+    }
+ }
+
+ 
+ .left-right{
+    .carousel-control-1{
+      @include carousel-button;
+      @include flex(start);
+      left: 0px
+    }
+    .carousel-control-2{
+      @include carousel-button;
+      @include flex(end);
+      
+      
+    }
+ }
+ .jewelry-home-section .left-right {
+  display: none;
+}
+
+#slider-change-img {
+  position:relative;
+  height:550px;
+  width:100%;
+  margin:0 auto;
+  background-image: url("../images/jewelry-carousel-image-1.png");
+
+&::before{
+  content: "";
+  background-color: #000000;
+  opacity: 45%;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  z-index: 9;
+}
+}
+
+#slider-change-img::after{
+  content: ' ';
+    display: block;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    display: inline;
+    z-index: 1;
+    background-image: url("../images/jewelry-carousel-image-2.png");
+    background-repeat: no-repeat;
+    background-position: 50% 0;
+    background-size: cover;
+}
+#slider-change-img::after{
+  content: ' ';
+    display: block;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    background-image: url("../images/jewelry-carousel-image-3.png");
+    background-repeat: no-repeat;
+    background-position: 50% 0;
+    background-size: cover;
+}
+
+@keyframes cf3FadeInOut {
+  0% {
+    opacity:1;
+  }
+  45% {
+    opacity:1;
+  }
+  55% {
+    opacity:0;
+  }
+  100% {
+    opacity:0;
+  }
+}
+
+#slider-change-img::after {
+animation-name: cf3FadeInOut;
+animation-timing-function: ease-in-out;
+animation-iteration-count: infinite;
+animation-duration: 10s;
+animation-direction: alternate;
+}
+
+.jewelry-home-section ol.carousel-indicators.gap-4 {
+  display: none;
+}

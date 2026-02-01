@@ -1,0 +1,123 @@
+
+.wish-list-section{
+    .main-headding{
+      h3{
+        font-size: $font-medium;
+      }
+    }
+    .wish-main-headding{
+      background-color: rgb(235, 235, 235);
+      border-radius: 2px;
+      padding: 16px 0px;
+      padding-top: 20px;
+      text-align: center;
+      display: none;
+      @media (min-width: 992px){
+        display: flex;
+      }
+      .comen-class{
+        border-right: solid 1px #ffffff;
+      }
+      .item-cart-title{
+        h5{
+          font-size: 18px;
+          margin: 0%;
+        }
+      }
+    }
+  
+    .wish-list-cart{
+      border: solid 1px #e3e3e3;
+      .box-item-wish-list-1{
+        .wish-list-image-section{
+          margin: 20px 0px;
+          justify-content: center;
+          display: flex;
+          img{
+            width: 220px;
+            background-color: #f7f7f7;
+    
+          }
+        }
+        .wish-list-headding-section{
+          h4{
+            margin: 0%;
+            font-size: $font-regelur;
+            text-align: center;
+            margin-bottom: 15px;
+            @media (min-width: 768px){
+              display: none;
+            }
+          }
+        }
+    
+      }
+       .box-item-wish-list-2{
+        display: none;
+        @media (min-width: 768px){
+          display: block;
+          margin-top: 40px;
+        }
+        @media (min-width: 992px){
+          margin: 20px 0px;
+        }
+        .wish-list-product-name{
+          margin: 20px 0px;
+          h4{
+            margin: 0%;
+            font-size: 18px ;
+          }
+        }
+      }
+      .box-item-wish-list-3{
+        display: none;
+        @media (min-width: 992px){
+          display: block;
+        }
+      }
+      .box-item-wish-list-4{
+        .wishlist-cart{
+          margin-top: 20px;
+          input{
+            border-radius: 0px;
+            &:focus{
+              box-shadow: none;
+            }
+            &:focus-visible{
+              border:solid 1px black;
+            }
+          }
+        }
+        .wish-button{
+          margin-top: 12px;
+          a{
+            text-decoration: none;
+            border-radius: 5px;
+            color: $text-color;
+            padding: 6px 20px;
+            padding-top: 7px;
+            background-color: rgb(0, 0, 0);
+            display:block;
+            text-align: center;
+    
+            &:hover{
+              @include hover;
+            }
+          }
+        }
+      }
+      .box-item-wish-list-5{
+        .trash-button{
+          margin-top: 30px;
+          text-align: center;
+          a{
+            text-decoration: none;
+            display: inline-block;
+            color: $headding-color;
+            font-size: $font-regelur;
+          }
+        }
+      }
+    }
+    
+  }
